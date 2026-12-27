@@ -261,10 +261,11 @@ export const projets: Projet[] = [
         description: "Landing page éditoriale pour une donuterie artisanale de Moncton, entre identité gourmande, menu et commandes.",
         longDescription: "Le Petit Bleu présente une donuterie artisanale de Moncton à travers une identité visuelle colorée et généreuse. L'expérience raconte l'histoire de la marque, détaille les donuts et cafés de spécialité, valorise les offres pour événements et guide les visiteurs vers la commande, Instagram ou la boutique physique.",
         tech: ["Next.js", "React", "Responsive Design", "Internationalisation", "Animations"],
-        image: "/images/projects/lepetitbleu.png",
+        image: "/images/projects/lepetitbleu-accueil.jpg",
         gallery: [
-            "/images/projects/lepetitbleu.png",
-            "/images/projects/lepetitbleu-detail.png"
+            "/images/projects/lepetitbleu-accueil.jpg",
+            "/images/projects/lepetitbleu-donuts.jpg",
+            "/images/projects/lepetitbleu-boite.jpg"
         ],
         demo: "https://lepetitbleu.vercel.app/",
         features: [
