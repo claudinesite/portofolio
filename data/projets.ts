@@ -23,11 +23,11 @@ export const projets: Projet[] = [
         description: "Site romantique et animé pour une photographe de mariages, de naissances et d’événements.",
         longDescription: "Élise Moreau est un projet de démonstration imaginé pour une photographe de mariages, de naissances et d’événements. La page se lit comme un album de souvenirs : une vidéo ouvre le récit, les photos se posent comme des tirages, puis restent suspendues à un fil d’or qui suit le défilement. Un formulaire guide la demande de réservation selon le type de séance.",
         tech: ["JavaScript", "GSAP", "HTML", "CSS"],
-        image: "/images/projects/elise-moreau.jpg",
+        image: "/images/projects/elise-moreau-accueil.jpg",
         gallery: [
-            "/images/projects/elise-moreau.jpg",
-            "/images/projects/elise-moreau-services.jpg",
-            "/images/projects/elise-moreau-galerie.jpg"
+            "/images/projects/elise-moreau-accueil.jpg",
+            "/images/projects/elise-moreau-seances.jpg",
+            "/images/projects/elise-moreau-fil-dore.jpg"
         ],
         demo: "https://elise-moreau.vercel.app/",
         features: [
