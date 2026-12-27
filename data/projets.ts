@@ -16,6 +16,28 @@ export interface Projet {
 
 export const projets: Projet[] = [
     {
+        id: 14,
+        slug: "elise-moreau",
+        titre: "Élise Moreau",
+        categorie: "Landing page",
+        description: "Site romantique et animé pour une photographe de mariages, de naissances et d’événements.",
+        longDescription: "Élise Moreau est un projet de démonstration imaginé pour une photographe de mariages, de naissances et d’événements. La page se lit comme un album de souvenirs : une vidéo ouvre le récit, les photos se posent comme des tirages, puis restent suspendues à un fil d’or qui suit le défilement. Un formulaire guide la demande de réservation selon le type de séance.",
+        tech: ["JavaScript", "GSAP", "HTML", "CSS"],
+        image: "/images/projects/elise-moreau.jpg",
+        gallery: [
+            "/images/projects/elise-moreau.jpg",
+            "/images/projects/elise-moreau-services.jpg",
+            "/images/projects/elise-moreau-galerie.jpg"
+        ],
+        demo: "https://elise-moreau.vercel.app/",
+        features: [
+            "Accueil en vidéo et mots écrits à la main qui se tracent à l’écran",
+            "Galerie horizontale suspendue à un fil d’or, avec agrandissement des photos",
+            "Formulaire de réservation adapté au mariage, à la naissance ou à l’événement",
+            "Mise en page mobile et animations réduites selon les préférences du visiteur"
+        ]
+    },
+    {
         id: 13,
         slug: "mosaique",
         titre: "Mosaïque",
