@@ -215,27 +215,6 @@ export const projets: Projet[] = [
         ]
     },
     {
-        id: 9,
-        slug: "malt-social",
-        titre: "Malt Social",
-        categorie: "Landing page",
-        description: "Landing page immersive pour une marque de bière artisanale pensée autour du produit et du partage.",
-        longDescription: "Malt Social développe un univers de marque fort autour de la bière artisanale, des longues tablées et des histoires partagées. L'expérience combine typographie expressive, scène produit animée, storytelling de marque et parcours vers la boutique, la newsletter et les points de vente.",
-        tech: ["Astro", "WebGL", "JavaScript", "Animations 3D", "GPT-5.6"],
-        image: "/images/projects/malt-social.png",
-        gallery: [
-            "/images/projects/malt-social.png",
-            "/images/projects/malt-social-detail.png"
-        ],
-        demo: "https://malt-social.vercel.app/",
-        features: [
-            "Hero immersif centré sur le packaging de la bière",
-            "Présentation détaillée d'une bière saisonnière",
-            "Storytelling de marque et annuaire des points de vente",
-            "Accès à la boutique et inscription à la newsletter"
-        ]
-    },
-    {
         id: 10,
         slug: "dupliclean",
         titre: "DupliClean",
