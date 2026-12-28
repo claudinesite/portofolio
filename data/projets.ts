@@ -65,16 +65,16 @@ export const projets: Projet[] = [
         titre: "DocEmploi",
         categorie: "Plateforme web",
         description: "Plateforme de recherche d’emploi dans le domaine de la santé.",
-        longDescription: "DocEmploi est une solution complète permettant aux professionnels de la santé de trouver des opportunités de carrière adaptées. La plateforme intègre un système de filtrage avancé, une gestion de profil candidat et un tableau de bord pour les recruteurs.",
-        tech: ["Next.js", "TypeScript", "Supabase", "Motion framer"],
+        longDescription: "DocEmploi est un job board dédié à la santé au Togo. Les visiteurs trouvent une offre par poste, ville, spécialité ou type de contrat, consultent les détails et la partagent. Un espace d’administration sécurisé permet de gérer les offres et les spécialités.",
+        tech: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
         image: "/images/projects/docemploi-accueil.jpg",
         gallery: ["/images/projects/docemploi-galerie.jpg", "/images/projects/docadmin.png"],
         demo: "https://docemploi.com",
         features: [
-            "Recherche multicritères (spécialité, lieu, type de contrat)",
-            "Gestion de CV et lettres de motivation",
-            "Espace recruteur avec suivi des candidatures",
-            "Notifications email en temps réel"
+            "Recherche et filtres par spécialité, ville et type de contrat",
+            "Page de détails et partage sur WhatsApp, Facebook et LinkedIn",
+            "Espace d’administration pour gérer les offres et les spécialités",
+            "Accès protégé et règles de sécurité dans la base Supabase"
         ]
     },
     {
