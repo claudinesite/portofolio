@@ -67,8 +67,8 @@ export const projets: Projet[] = [
         description: "Plateforme de recherche d’emploi dans le domaine de la santé.",
         longDescription: "DocEmploi est une solution complète permettant aux professionnels de la santé de trouver des opportunités de carrière adaptées. La plateforme intègre un système de filtrage avancé, une gestion de profil candidat et un tableau de bord pour les recruteurs.",
         tech: ["Next.js", "TypeScript", "Supabase", "Motion framer"],
-        image: "/images/projects/docemploi.png",
-        gallery: ["/images/projects/docemploi.png", "/images/projects/docadmin.png"],
+        image: "/images/projects/docemploi-accueil.jpg",
+        gallery: ["/images/projects/docemploi-galerie.jpg", "/images/projects/docadmin.png"],
         demo: "https://docemploi.com",
         features: [
             "Recherche multicritères (spécialité, lieu, type de contrat)",
