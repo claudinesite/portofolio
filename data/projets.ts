@@ -38,6 +38,27 @@ export const projets: Projet[] = [
         ]
     },
     {
+        id: 15,
+        slug: "alexandra-roche",
+        titre: "Alexandra Roche",
+        categorie: "Landing page",
+        description: "Site immersif pour une cheffe privée et traiteure, où l’assiette se compose au défilement.",
+        longDescription: "Alexandra Roche est un projet de démonstration imaginé pour une cheffe privée et traiteure. Dès l’ouverture, ses plats défilent à l’intérieur des lettres de son nom. L’assiette se dresse ensuite ingrédient par ingrédient au défilement, puis la vapeur écrit son prénom. Avant la réservation, une table dressée remplit l’écran et ses chandelles s’allument une à une.",
+        tech: ["JavaScript", "GSAP", "HTML", "CSS"],
+        image: "/images/projects/alexandra-roche-accueil.jpg",
+        gallery: [
+            "/images/projects/alexandra-roche-accueil.jpg",
+            "/images/projects/alexandra-roche-cheffe.jpg"
+        ],
+        demo: "https://alex-chef-prive.vercel.app/",
+        features: [
+            "Écran d’ouverture à la première visite, avec les plats dans les lettres et un décompte",
+            "Assiette composée ingrédient par ingrédient au fil du défilement",
+            "Carte interactive dont la photo change au survol de chaque plat",
+            "Mise en page mobile et animations réduites selon les préférences du visiteur"
+        ]
+    },
+    {
         id: 13,
         slug: "mosaique",
         titre: "Mosaïque",
